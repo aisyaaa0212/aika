@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <title>SAS CODING AI Aisya Faqiha X TKP</title>
+</head>
+<body>
+    <header>
+    <h1>AIKA — Personal Brand</h1>
+    <nav>
+        <a href="#about">About</a>
+        <a href="#services">Layanan</a>
+        <a href="#portfolio">Portfolio</a>
+        <a href="#contact">Kontak</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <h2>Aika Studio</h2>
+    <p>Explore with me!</p>
+    <a href="#services" class="btn">Intip di sini</a>
+</section>
+
+<section id="about">
+    <h3>Tentang Aika</h3>
+    <p>
+        Aika adalah ruang kecil tempat kreativitas tumbuh pelan-pelan.
+Di sini, gambar-gambar sederhana, desain Canva, rancangan SketchUp, sampai garis-garis AutoCAD ketemu dalam satu alur yang sama: keinginan buat terus belajar dan bikin hal-hal yang punya makna.
+
+Datang dari dunia TKP, Aika gak cuma suka membangun ruang di layar kerja—tapi juga suka membangun suasana lewat masakan, hobi eksplor hal baru, dan proses trial-error yang kadang berantakan tapi selalu ada ceritanya.
+
+Brand ini ada sebagai catatan perjalanan: karya-karya kecil, skill yang lagi berkembang, dan semua proses yang ngebentuk Aika jadi versi dirinya sekarang.
+Gak buru-buru. Gak harus sempurna.
+Pokoknya perlahan, tapi selalu maju.
+    </p>
+</section>
+
+<section id="services">
+    <h3>Layanan</h3>
+    <div class="services">
+        <div class="card">
+            <h4>Desain Visual</h4>
+            <p>Mengerjakan desain ilustrasi, gambar digital, atau visual kreatif lainnya yang rapi dan estetis sesuai kebutuhan kamu.</p>
+        </div>
+        <div class="card">
+            <h4>3D Modeling</h4>
+            <p>Membuat model 3D sederhana seperti bangunan atau ruang menggunakan SketchUp/AutoCAD, dengan tampilan yang jelas dan terstruktur.</p>
+        </div>
+        <div class="card">
+            <h4>Dubbing Voice</h4>
+            <p>Mengisi suara untuk kebutuhan konten, narasi, atau audio pendek dengan tone yang natural dan enak didengar.</p>
+        </div>
+    </div>
+</section>
+
+<section id="portfolio">
+    <h3>Portfolio</h3>
+
+    <div class="portfolio-items">
+
+        <div class="card">
+            <img src="Foto/ui-portfolio.png" alt="UI Website Portofolio" class="portfolio-img">
+            <h4>UI Website Portofolio Pribadi</h4>
+            <p>Membuat UI website portofolio pribadi sebagai latihan mengikuti tutorial, untuk memahami layout, navigasi, dan tampilan dasar web.</p>
+        </div>
+
+        <div class="card">
+            <img src="Foto/rumah-type36.png" alt="Desain Rumah Type 36" class="portfolio-img">
+            <h4>Desain Rumah Type 36</h4>
+            <p>Desain 3D rumah Type 36 sebagai latihan pertama dalam memvisualisasikan bangunan secara tiga dimensi menggunakan SketchUp.</p>
+        </div>
+
+        <div class="card">
+            <img src="Foto/rumah-2lantai.png" alt="Desain Rumah 2 Lantai" class="portfolio-img">
+            <h4>Desain Rumah 2 Lantai</h4>
+            <p>Mengubah ilustrasi rumah 2 lantai menjadi model 3D di SketchUp untuk visualisasi yang lebih nyata dan terstruktur.</p>
+        </div>
+
+        <div class="card">
+            <img src="Foto/denah-belajar.png" alt="Denah Ruang Belajar AutoCAD" class="portfolio-img">
+            <h4>Denah Learning Room CAD</h4>
+            <p>Mengubah model 3D dari SketchUp menjadi denah 2D yang jelas dan rapi menggunakan AutoCAD.</p>
+        </div>
+
+        <div class="card">
+            <img src="Foto/poster-konser.png" alt="Poster Konser" class="portfolio-img">
+            <h4>Desain Poster Konser Musik</h4>
+            <p>Desain poster sederhana yang diubat menggunakan Canva.</p>
+        </div>
+
+       <div class="card">
+            <video controls>
+            <source src="Foto/iklan-video.mp4" type="video/mp4">
+            </video>
+            <h4>Desain Iklan Animasi</h4>
+            <p>Video animasi poster yang dibuat menggunakan Canva.</p>
+
+    </div>
+        <div id="lightbox" class="lightbox">
+            <span class="close">&times;</span>
+            <img class="lightbox-content" id="lightbox-img">
+</section>
+
+
+<section id="contact">
+    <h3>Kontak</h3>
+    <p>
+        Instagram: @aiki.02<br>
+        WhatsApp: 0821-1085-0220<br>
+        Email: aisyafm0212@email.com
+    </p>
+</section>
+
+<footer>
+    © 2025 AIKA. All rights reserved.
+</footer>
+
+<script>
+const lightbox = document.getElementById('lightbox');
+const lightboxImg = document.getElementById('lightbox-img');
+const portfolioImgs = document.querySelectorAll('.portfolio-img');
+const closeBtn = document.querySelector('.close');
+
+portfolioImgs.forEach(img => {
+    img.addEventListener('click', () => {
+        lightbox.style.display = 'block';
+        lightboxImg.src = img.src;
+    });
+});
+
+closeBtn.addEventListener('click', () => {
+    lightbox.style.display = 'none';
+});
+
+// klik di luar gambar juga bisa nutup
+lightbox.addEventListener('click', (e) => {
+    if (e.target === lightbox) lightbox.style.display = 'none';
+});
+</script>
+
+</body>
+</html>
